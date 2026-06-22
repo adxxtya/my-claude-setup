@@ -24,6 +24,9 @@ security/
 file-history/
 tasks/
 
+# Client-sensitive content
+plans/
+
 # PII / user data backups
 skills/daxido-delete-user/backups/
 skills/**/backups/
