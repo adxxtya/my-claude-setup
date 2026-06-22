@@ -1,0 +1,470 @@
+﻿{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
+    "CLAUDE_FLOW_V3_ENABLED": "true",
+    "CLAUDE_FLOW_HOOKS_ENABLED": "true",
+    "FIGMA_API_KEY": "YOUR_FIGMA_API_KEY"
+  },
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "WebFetch",
+      "Grep",
+      "Glob",
+      "NotebookEdit",
+      "WebSearch",
+      "Bash(bash C:/tmp/e2e-test.sh)",
+      "Bash(bash C:/tmp/stress-test.sh)",
+      "Bash(find /c/Brojects/daxido -path *models* -name *.kt -o -path *models* -name *.swift)",
+      "Bash(node update_driver_by_phone.js)",
+      "Bash(npm init:*)",
+      "Bash(node -e \"console.log\\(JSON.parse\\(require\\(''fs''\\).readFileSync\\(''/c/Brojects/daxido/daxido-platform/node_modules/@aws-sdk/client-dynamodb/package.json'',''utf8''\\)\\).main\\)\")",
+      "Bash(node -e \"const p = require\\(''./node_modules/@aws-sdk/client-dynamodb/package.json''\\); console.log\\(p.main, p.module, p.exports && p.exports[''.'']\\)\")",
+      "Bash(python -c \":*)",
+      "Read(//c/tmp/**)",
+      "Bash(cp /c/Brojects/daxido/daxido-platform/infrastructure/scripts/update_driver_by_phone.js .)",
+      "Bash(node -e \":*)",
+      "Bash(aws dynamodb:*)",
+      "Bash(__NEW_LINE_d56d581ff3e02f8d__ python -c \":*)",
+      "Bash(grep -E .dart$)",
+      "Bash(grep -r onMenuPressed c:Brojectsdaxidodaxido-platformappsdriver_applib --include=*.dart)",
+      "Bash(xargs ls:*)",
+      "Bash(ls -la /c/Brojects/daxido/daxido-platform/apps/driver_app/*.md)",
+      "Bash(flutter doctor:*)",
+      "Bash(grep -r \"Flutter engine connected\\\\|Connected engine count\" c:/Brojects/daxido/daxido-platform/apps/driver_app/android --include=*.kt --include=*.java)",
+      "Bash(flutter --version)",
+      "Read(//c/flutter/packages/flutter_tools/lib/src/base/**)",
+      "Read(//c/flutter/packages/flutter_tools/lib/src/**)",
+      "Bash(grep -c:*)",
+      "Bash(adb -s 192.168.1.23:41279 shell echo connected)",
+      "Bash(adb devices:*)",
+      "Bash(bash debug_hotreload.sh)",
+      "Bash(wsl bash:*)",
+      "Bash(find /c/Brojects/daxido -type f -name *driver*)",
+      "Bash(find /c/Brojects/daxido/daxido-platform -type f \\\\\\(-name *script* -o -name *cli* -o -name *command* \\\\\\) -path */scripts/*)",
+      "Bash(find c:Brojectsdaxidodaxido-platformappsdriver_applibfeatures -type f -name *.dart)",
+      "Bash(grep -v \"$\")",
+      "Read(//c/Users/maury/AppData/Local/Android/Sdk/ndk/**)",
+      "Bash(flutter gen-l10n:*)",
+      "Bash(while read:*)",
+      "Bash(do if:*)",
+      "Bash(then echo:*)",
+      "Bash(fi)",
+      "Read(//dev/**)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//c/Brojects/daxido/**)",
+      "Bash(grep -E \"\\\\.\\(dart|kt|swift\\)$\")",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/driver_app -type f -name *splash* -o -name *main.dart)",
+      "Bash(grep -r \"Table.*DaxiDo\" /c/Brojects/daxido/daxido-platform/infrastructure/cdk/bin/*.ts)",
+      "Bash(grep -r \"ScheduledRides\\\\|scheduled\" /c/Brojects/daxido/daxido-platform/infrastructure/cdk/bin/*.ts)",
+      "Bash(ls -la /c/Brojects/daxido/daxido-platform/infrastructure/cdk/*.ts)",
+      "Bash(ls /c/Brojects/daxido/daxido-platform/infrastructure/cdk/lib/*.ts)",
+      "Bash(npx cdk:*)",
+      "Bash(powershell -Command \"Compress-Archive -Path * -DestinationPath C:/tmp/scheduled-rides.zip -Force\")",
+      "Bash(xargs -I {} basename {})",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda invoke --function-name \"DaxiDoInfrastructureStack-FareCalculationFunction9-79K1GuZ5laVy\" --payload '{\"\"\"\"httpMethod\"\"\"\":\"\"\"\"POST\"\"\"\",\"\"\"\"path\"\"\"\":\"\"\"\"/fare-estimate\"\"\"\",\"\"\"\"body\"\"\"\":\"\"\"\"{\\\\\"\"\"\"pickupLat\\\\\"\"\"\":12.988,\\\\\"\"\"\"pickupLng\\\\\"\"\"\":77.617,\\\\\"\"\"\"dropLat\\\\\"\"\"\":12.996,\\\\\"\"\"\"dropLng\\\\\"\"\"\":77.621,\\\\\"\"\"\"vehicleType\\\\\"\"\"\":\\\\\"\"\"\"auto\\\\\"\"\"\",\\\\\"\"\"\"distanceKm\\\\\"\"\"\":1.0}\"\"\"\"}' /tmp/fare-test-response.json --query \"FunctionError\" --output text)",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda invoke --function-name \"DaxiDoInfrastructureStack-FareCalculationFunction9-79K1GuZ5laVy\" --payload \"fileb://C:/tmp/fare-payload.json\" C:/tmp/fare-response.json)",
+      "Bash(powershell -Command \"Compress-Archive -Path index.js -DestinationPath scheduled-rides.zip -Force\")",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda update-function-code --function-name \"DaxiDoInfrastructureStack-ScheduledRidesFunction62-VMpJj61Fhbzq\" --zip-file fileb://scheduled-rides.zip --query \"LastModified\" --output text)",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda update-function-code --function-name \"DaxiDoInfrastructureStack-ScheduledRidesFunction01-4PCFomHu8d1v\" --zip-file fileb://scheduled-rides.zip --query \"LastModified\" --output text)",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda get-function --function-name \"DaxiDoInfrastructureStack-ScheduledRidesFunction01-4PCFomHu8d1v\" --query \"Configuration.LastModified\" --output text)",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/rider_app/lib/features/scheduled_rides -type f -name *.dart)",
+      "Bash(grep -E \"^\\\\s+if \\\\\\(method === ''\\(GET|POST|PUT|DELETE\\)''\" /c/Brojects/daxido/daxido-platform/infrastructure/cdk/lambdas/scheduled-rides/index.js)",
+      "Read(//c/Brojects/daxido/daxido-platform/apps/rider_app/NR>=300 && NR<=350 && /Widget _build/**)",
+      "Read(//c/Brojects/daxido/daxido-platform/apps/rider_app/NR>=1050 && NR<=1110 && /Widget _build/**)",
+      "Bash(awk 'NR>=1060 && NR<=1115' lib/features/booking/screens/route_confirmation_screen.dart)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(''''\\\\n''''.join\\(k for k in d if not k.startswith\\(''''@''''\\)\\)\\)\")",
+      "Bash(grep -v \"//\\\\|Text\\(l10n\\\\.\\\\|Text\\(s\\\\.\\\\|Text\\($\\\\|coopStrings\\\\|CoopStrings\")",
+      "Bash(grep -v \"//\\\\|Text\\(l10n\\\\.\\\\|Text\\(s\\\\.\\\\|Text\\($\\\\|coopStrings\\\\|CoopStrings\\\\|ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â®ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â³\\\\|+91\\\\|Development Mode\\\\|SNS is disabled\\\\|Your OTP:\")",
+      "Bash(sort -t: -k1,1)",
+      "Bash(rm -f scheduled-rides.zip)",
+      "Bash(zip -r scheduled-rides.zip index.js package.json node_modules/)",
+      "Bash(powershell -Command \"Compress-Archive -Path index.js, package.json, node_modules -DestinationPath scheduled-rides.zip -Force\")",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda update-function-code --function-name DaxiDoScheduledRidesFunction --zip-file fileb://c:/Brojects/daxido/daxido-platform/infrastructure/cdk/lambdas/scheduled-rides/scheduled-rides.zip --region ap-south-1 --query 'FunctionName,CodeSize,LastModified' --output table)",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda update-function-code --function-name DaxiDoScheduledRidesFunction --zip-file fileb://c:/Brojects/daxido/daxido-platform/infrastructure/cdk/lambdas/scheduled-rides/scheduled-rides.zip --region ap-south-1)",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda list-functions --region ap-south-1 --query 'Functions[*].FunctionName' --output text)",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda update-function-code --function-name DaxiDoInfrastructureStack-ScheduledRidesFunction01-4PCFomHu8d1v --zip-file fileb://c:/Brojects/daxido/daxido-platform/infrastructure/cdk/lambdas/scheduled-rides/scheduled-rides.zip --region ap-south-1)",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/driver_app -type f \\\\\\(-name *theme* -o -name *splash* -o -name *launch* \\\\\\) -path */lib/*)",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/rider_app -type f \\\\\\(-name *theme* -o -name *splash* -o -name *launch* \\\\\\) -path */lib/*)",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/driver_app/android/app/src/main/res -type f \\\\\\(-name *.png -o -name *.jpg \\\\\\))",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/rider_app/android/app/src/main/res -type f \\\\\\(-name *.png -o -name *.jpg \\\\\\))",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/driver_app/android/app/src/main/res/mipmap* -type f)",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/rider_app/android/app/src/main/res/mipmap* -type f)",
+      "Bash(find /c/Brojects/daxido/daxido-platform/apps/driver_app/ios -name *.xcconfig -o -name GeneratedPluginRegistrant.swift)",
+      "Bash(ls -la /c/Brojects/daxido/daxido-platform/apps/driver_app/android/app/src/main/res/values*)",
+      "Bash(MSYS_NO_PATHCONV=1 aws dynamodb update-item --table-name DaxiDoScheduledRides --region ap-south-1 --key '{\"\"scheduledRideId\"\": {\"\"S\"\": \"\"sched_1775042210917_gdf3fu7qk\"\"}, \"\"userId\"\": {\"\"S\"\": \"\"rider_81c33d0a-d041-702b-0c8f-32ec4538eed6\"\"}}' --update-expression \"SET #s = :cancelled\" --expression-attribute-names '{\"\"#s\"\": \"\"status\"\"}' --expression-attribute-values '{\"\":cancelled\"\": {\"\"S\"\": \"\"cancelled\"\"}}')",
+      "Bash(__NEW_LINE_40645aad1c2240fa__ MSYS_NO_PATHCONV=1 aws dynamodb update-item --table-name DaxiDoScheduledRides --region ap-south-1 --key '{\"\"scheduledRideId\"\": {\"\"S\"\": \"\"sched_1775042872080_kf4v1e4za\"\"}, \"\"userId\"\": {\"\"S\"\": \"\"rider_81c33d0a-d041-702b-0c8f-32ec4538eed6\"\"}}' --update-expression \"SET #s = :cancelled\" --expression-attribute-names '{\"\"#s\"\": \"\"status\"\"}' --expression-attribute-values '{\"\":cancelled\"\": {\"\"S\"\": \"\"cancelled\"\"}}')",
+      "Bash(__NEW_LINE_40645aad1c2240fa__ MSYS_NO_PATHCONV=1 aws dynamodb update-item --table-name DaxiDoScheduledRides --region ap-south-1 --key '{\"\"scheduledRideId\"\": {\"\"S\"\": \"\"sched_1775040332935_b0tirx891\"\"}, \"\"userId\"\": {\"\"S\"\": \"\"rider_81c33d0a-d041-702b-0c8f-32ec4538eed6\"\"}}' --update-expression \"SET #s = :cancelled\" --expression-attribute-names '{\"\"#s\"\": \"\"status\"\"}' --expression-attribute-values '{\"\":cancelled\"\": {\"\"S\"\": \"\"cancelled\"\"}}')",
+      "Bash(__NEW_LINE_40645aad1c2240fa__ MSYS_NO_PATHCONV=1 aws dynamodb update-item --table-name DaxiDoScheduledRides --region ap-south-1 --key '{\"\"scheduledRideId\"\": {\"\"S\"\": \"\"sched_1775040152653_uf4j56d18\"\"}, \"\"userId\"\": {\"\"S\"\": \"\"rider_81c33d0a-d041-702b-0c8f-32ec4538eed6\"\"}}' --update-expression \"SET #s = :cancelled\" --expression-attribute-names '{\"\"#s\"\": \"\"status\"\"}' --expression-attribute-values '{\"\":cancelled\"\": {\"\"S\"\": \"\"cancelled\"\"}}')",
+      "Bash(MSYS_NO_PATHCONV=1 aws lambda invoke --function-name DaxiDoInfrastructureStack-ScheduledRidesFunction01-4PCFomHu8d1v --region ap-south-1 --payload '{\"\"httpMethod\"\":\"\"POST\"\",\"\"path\"\":\"\"/scheduled-rides\"\",\"\"body\"\":\"\"{\\\\\"\"riderId\\\\\"\":\\\\\"\"test\\\\\"\",\\\\\"\"pickupAddress\\\\\"\":\\\\\"\"a\\\\\"\",\\\\\"\"pickupLatitude\\\\\"\":12.9,\\\\\"\"pickupLongitude\\\\\"\":77.6,\\\\\"\"destinationAddress\\\\\"\":\\\\\"\"b\\\\\"\",\\\\\"\"destinationLatitude\\\\\"\":13.0,\\\\\"\"destinationLongitude\\\\\"\":77.7,\\\\\"\"vehicleType\\\\\"\":\\\\\"\"auto\\\\\"\",\\\\\"\"scheduledTime\\\\\"\":\\\\\"\"2026-04-01T12:35:00.000Z\\\\\"\"}\"\"}' /tmp/lambda_test.json)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(json.dumps\\({k:v for k,v in i.items\\(\\) if k in [''''driverId'''',''''name'''',''''phone'''',''''profilePhoto'''',''''profilePhotoUrl'''',''''photoUrl'''',''''photo'''',''''imageUrl'''']}, indent=2\\)\\) for i in d[''''Items'''']]\")",
+      "Bash(node -e \"const d=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); const j=JSON.parse\\(d\\); j.Items.forEach\\(i=>{ const keys=[''''driverId'''',''''name'''',''''phone'''',''''profilePhoto'''',''''profilePhotoUrl'''',''''photoUrl'''',''''photo'''',''''imageUrl'''',''''selfieUrl'''']; const out={}; keys.forEach\\(k=>{ if\\(i[k]\\) out[k]=i[k]; }\\); console.log\\(JSON.stringify\\(out,null,2\\)\\); }\\)\")",
+      "Bash(node -e \"const d=JSON.parse\\(require\\(''''fs''''\\).readFileSync\\(''''/tmp/drivers.json'''',''''utf8''''\\)\\); d.Items.forEach\\(i=>{ const keys=[''''driverId'''',''''userId'''',''''name'''',''''phone'''',''''profilePhoto'''',''''profilePhotoUrl'''',''''photoUrl'''',''''photo'''',''''imageUrl'''',''''selfieUrl'''',''''documents'''']; const out={}; keys.forEach\\(k=>{ if\\(i[k]\\) out[k]=i[k]; }\\); console.log\\(JSON.stringify\\(out,null,2\\)\\); }\\)\")",
+      "Bash(aws lambda:*)",
+      "Bash(powershell -Command \"Compress-Archive -Path * -DestinationPath C:/tmp/driver-profile.zip -Force\")",
+      "Bash(aws ecs:*)",
+      "Bash(aws ecr:*)",
+      "Bash(aws elbv2:*)",
+      "Bash(aws apigatewayv2:*)",
+      "Bash(find c:/Brojects/daxido/daxido-platform -name *.go)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://tqw2prl9gj.execute-api.ap-south-1.amazonaws.com/healthz)",
+      "Bash(curl -s https://tqw2prl9gj.execute-api.ap-south-1.amazonaws.com/healthz)",
+      "Bash(curl -s https://tqw2prl9gj.execute-api.ap-south-1.amazonaws.com/readyz)",
+      "Read(//c/c/Brojects/**)",
+      "Bash(cp \"/c/Users/maury/.claude/plans/based-on-the-pdf-streamed-wolf.md\" \"/c/Brojects/medicine-marketplace-app/docs/plans/right-supplements-full-build.md\" && echo \"synced $\\(wc -l < /c/Brojects/medicine-marketplace-app/docs/plans/right-supplements-full-build.md\\) lines\")",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_fill_form",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_close",
+      "Bash(npx @claude-flow*)",
+      "Bash(npx claude-flow*)",
+      "Bash(node .claude/*)",
+      "mcp__claude-flow__*",
+      "mcp__plugin_figma_figma__use_figma",
+      "mcp__plugin_figma_figma__get_metadata",
+      "mcp__plugin_figma_figma__get_screenshot"
+    ],
+    "defaultMode": "acceptEdits",
+    "additionalDirectories": [
+      "\\tmp",
+      "C:\\Users\\maury\\.claude\\plans"
+    ]
+  },
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c [console]::beep(1000,300); Start-Sleep -Milliseconds 150; [console]::beep(1200,300)",
+            "timeout": 3000
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "INPUT=$(cat); PROMPT=$(echo \"$INPUT\" | python3 -c \"import sys,json; print(json.load(sys.stdin).get('prompt',''))\" 2>/dev/null); if echo \"$PROMPT\" | grep -qEi '(AKIA[A-Z0-9]{16}|ghp_[a-zA-Z0-9]{36}|sk-[a-zA-Z0-9]{20,}|glpat-[a-zA-Z0-9-]{20})'; then echo '[SECRET IN PROMPT] Possible secret pasted into prompt. Remove before continuing.' >&2; exit 2; fi",
+            "timeout": 3000
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\hooks\\caveman-mode-tracker.js\"",
+            "timeout": 5,
+            "statusMessage": "Tracking caveman mode..."
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Grep",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ~/.claude/hooks/serena-grep-guard.js",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "Glob",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ~/.claude/hooks/serena-glob-guard.js",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CMD=$(cat | python3 -c \"import sys,json; print(json.load(sys.stdin).get('tool_input',{}).get('command',''))\" 2>/dev/null); if echo \"$CMD\" | grep -qEi '(rm\\s+-rf\\s+[/~]|git\\s+reset\\s+--hard|git\\s+push\\s+--force|DROP\\s+TABLE|DROP\\s+DATABASE|kubectl\\s+delete|docker\\s+system\\s+prune\\s+-a|format\\s+[A-Z]:)'; then echo '[BLOCKED] Destructive command detected. Review carefully before proceeding.' >&2; exit 2; fi",
+            "timeout": 3000
+          },
+          {
+            "type": "command",
+            "command": "CMD=$(cat | python3 -c \"import sys,json; print(json.load(sys.stdin).get(\"tool_input\",{}).get(\"command\",\"\"))\" 2>/dev/null); if echo \"$CMD\" | grep -qE \"\\-\\-no-verify\"; then echo \"[BLOCKED] --no-verify is not allowed. Fix the hook failure instead.\" >&2; exit 2; fi; BRANCH=$(git branch --show-current 2>/dev/null); if echo \"$BRANCH\" | grep -qE \"^(main|master)$\"; then echo \"[WARNING] Committing to $BRANCH. Create a feature branch unless intentional.\" >&2; fi; for f in $(git diff --cached --name-only 2>/dev/null); do case \"$f\" in *.py) python3 -m ruff check --fix \"$f\" 2>/dev/null && python3 -m ruff format \"$f\" 2>/dev/null ;; *.ts|*.tsx|*.js|*.jsx) npx --yes biome check --write \"$f\" 2>/dev/null ;; *.go) gofumpt -w \"$f\" 2>/dev/null ;; *.rs) rustfmt \"$f\" 2>/dev/null ;; esac; done; git add -u 2>/dev/null || true",
+            "timeout": 30000
+          },
+          {
+            "type": "command",
+            "command": "node ~/.claude/hooks/serena-bash-guard.js",
+            "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-hook.cjs\" pre-command",
+            "timeout": 10000
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CONTENT=$(cat | python3 -c \"import sys,json; d=json.load(sys.stdin).get('tool_input',{}); print(d.get('content','') + d.get('new_string',''))\" 2>/dev/null); if echo \"$CONTENT\" | grep -qEi '(sk-[a-zA-Z0-9]{20,}|AKIA[A-Z0-9]{16}|ghp_[a-zA-Z0-9]{36}|glpat-[a-zA-Z0-9-]{20}|Bearer\\s+[a-zA-Z0-9._-]{20,}|xoxb-[a-zA-Z0-9-]{50,}|ya29\\.[a-zA-Z0-9._-]{50,})'; then echo '[SECRET DETECTED] Possible API key or token in file content. Use environment variables instead.' >&2; exit 2; fi",
+            "timeout": 3000
+          },
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-hook.cjs\" pre-edit",
+            "timeout": 10000
+          }
+        ]
+      },
+      {
+        "matcher": "Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/bin/check-orphan.sh",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "TaskCreate|TaskUpdate",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cozempic checkpoint 2>/dev/null || true",
+            "timeout": 5000
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/bin/loop-guard.sh",
+            "timeout": 3000,
+            "async": true
+          },
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-hook.cjs\" post-command",
+            "timeout": 10000,
+            "async": true
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-hook.cjs\" post-edit",
+            "timeout": 10000,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cozempic checkpoint 2>/dev/null || true",
+            "timeout": 5000,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "INPUT=$(cat); SESSION_ID=$(echo \"$INPUT\" | python3 -c \"import sys,json; print(json.load(sys.stdin).get('session_id',''))\" 2>/dev/null); TRANSCRIPT=$(echo \"$INPUT\" | python3 -c \"import sys,json; print(json.load(sys.stdin).get('transcript_path',''))\" 2>/dev/null); cozempic guard --daemon ${SESSION_ID:+--session $SESSION_ID} 2>/dev/null || true; cozempic digest inject ${TRANSCRIPT:+--session $TRANSCRIPT} 2>/dev/null || true",
+            "timeout": 10000
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/bin/session-resume.sh",
+            "timeout": 5000
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/bin/auto-onboard.sh",
+            "timeout": 3000
+          },
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-start.cjs\"",
+            "timeout": 25000,
+            "statusMessage": "Starting RuFlow..."
+          },
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-hook.cjs\" session-restore",
+            "timeout": 10000,
+            "statusMessage": "Restoring ruflo session..."
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\hooks\\caveman-activate.js\"",
+            "timeout": 5,
+            "statusMessage": "Loading caveman mode..."
+          }
+        ]
+      },
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\.claude-manager\\session-start-tap.js\""
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "TRANSCRIPT=$(cat | python3 -c \"import sys,json; print(json.load(sys.stdin).get('transcript_path',''))\" 2>/dev/null); cozempic checkpoint 2>/dev/null || true; cozempic digest flush ${TRANSCRIPT:+--session $TRANSCRIPT} 2>/dev/null || true",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cozempic post-compact 2>/dev/null || true; cozempic digest inject 2>/dev/null || true",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "INPUT=$(cat); if [ \"$(echo \"$INPUT\" | python3 -c \"import sys,json; print(json.load(sys.stdin).get('stop_hook_active','false'))\" 2>/dev/null)\" = \"true\" ]; then exit 0; fi; TRANSCRIPT=$(echo \"$INPUT\" | python3 -c \"import sys,json; print(json.load(sys.stdin).get('transcript_path',''))\" 2>/dev/null); cozempic checkpoint 2>/dev/null || true; cozempic digest flush ${TRANSCRIPT:+--session $TRANSCRIPT} 2>/dev/null || true",
+            "timeout": 15000
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/bin/require-connected-code.sh",
+            "timeout": 15000
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/bin/session-handover.sh",
+            "timeout": 15000,
+            "async": true
+          },
+          {
+            "type": "command",
+            "command": "\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\helpers\\ruflo-hook.cjs\" session-end",
+            "timeout": 10000,
+            "async": true
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "C:\\Windows\\System32\\cmd.exe /d /s /c \"\"C:\\nvm4w\\nodejs\\node.exe\" \"C:\\Users\\maury\\.claude\\plugins\\claude-hud\\statusline.mjs\"\""
+  },
+  "enabledPlugins": {
+    "vercel@claude-plugins-official": false,
+    "context7@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "ralph-loop@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "figma@claude-plugins-official": true,
+    "telegram@claude-plugins-official": false,
+    "stripe@claude-plugins-official": false,
+    "hookify@claude-plugins-official": true,
+    "security-guidance@claude-plugins-official": true,
+    "claude-council@hex-plugins": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "rust-analyzer-lsp@claude-plugins-official": true,
+    "semgrep@claude-plugins-official": false,
+    "code-review@claude-plugins-official": true,
+    "context-mode@context-mode": true,
+    "caveman@caveman": true,
+    "claude-hud@claude-hud": true
+  },
+  "extraKnownMarketplaces": {
+    "hex-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "hex/claude-marketplace"
+      }
+    },
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    },
+    "ruflo": {
+      "source": {
+        "source": "github",
+        "repo": "ruvnet/ruflo"
+      }
+    },
+    "claude-hud": {
+      "source": {
+        "source": "github",
+        "repo": "jarrodwatts/claude-hud"
+      }
+    }
+  },
+  "effortLevel": "high",
+  "mcpServers": {
+    "ruflo": {
+      "command": "ruflo",
+      "args": [
+        "mcp",
+        "start"
+      ]
+    }
+  }
+}
+

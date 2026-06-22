@@ -1,0 +1,214 @@
+{
+  "version": 2,
+  "plugins": {
+    "vercel@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\vercel\\0.44.0",
+        "version": "0.44.0",
+        "installedAt": "2026-05-17T09:53:26.063Z",
+        "lastUpdated": "2026-06-16T09:15:21.299Z",
+        "gitCommitSha": "61f1903bed7b322c9745f6ba67095bc006de7e63"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\context7\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-22T18:06:27.167Z",
+        "lastUpdated": "2026-06-22T10:10:38.227Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-22T18:06:44.738Z",
+        "lastUpdated": "2026-06-22T10:10:38.250Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\superpowers\\6.0.3",
+        "version": "6.0.3",
+        "installedAt": "2026-05-22T18:06:56.508Z",
+        "lastUpdated": "2026-06-19T09:06:12.370Z",
+        "gitCommitSha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\skill-creator\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-22T18:07:12.368Z",
+        "lastUpdated": "2026-06-22T10:10:38.275Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\claude-md-management\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-22T18:07:23.997Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\playwright\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-22T18:07:37.649Z",
+        "lastUpdated": "2026-06-22T10:10:38.237Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "ralph-loop@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\ralph-loop\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-22T18:08:06.398Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "claude-code-setup@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\claude-code-setup\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-22T18:08:35.823Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "telegram@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\telegram\\0.0.6",
+        "version": "0.0.6",
+        "installedAt": "2026-05-22T18:10:06.665Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "hookify@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\hookify\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-22T18:11:28.173Z",
+        "lastUpdated": "2026-06-22T10:10:38.216Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\security-guidance\\2.0.6",
+        "version": "2.0.6",
+        "installedAt": "2026-05-22T18:13:35.505Z",
+        "lastUpdated": "2026-06-13T09:43:14.555Z",
+        "gitCommitSha": "3449c10cd1f254c2529a4a7e96a094ef118a00a5"
+      }
+    ],
+    "figma@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\figma\\2.2.50",
+        "version": "2.2.50",
+        "installedAt": "2026-05-23T08:26:21.307Z",
+        "lastUpdated": "2026-06-11T14:45:20.090Z"
+      }
+    ],
+    "stripe@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\stripe\\0.2.0",
+        "version": "0.2.0",
+        "installedAt": "2026-05-23T08:26:21.307Z",
+        "lastUpdated": "2026-06-18T09:35:01.377Z",
+        "gitCommitSha": "d9527bfc2d0993f3d2a650501e53e4f68d179ca3"
+      }
+    ],
+    "claude-council@hex-plugins": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\hex-plugins\\claude-council\\2026.5.3",
+        "version": "2026.5.3",
+        "installedAt": "2026-05-29T11:29:10.394Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "04732ea326dd35e47a3f6319331297263e72d0dd"
+      }
+    ],
+    "pyright-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\pyright-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-29T21:01:10.127Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "42487ee6fd791694cc9724f5d065c5872afc2a19"
+      }
+    ],
+    "rust-analyzer-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\rust-analyzer-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-29T21:01:10.127Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "42487ee6fd791694cc9724f5d065c5872afc2a19"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\code-review\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-29T21:01:10.127Z",
+        "lastUpdated": "2026-06-22T10:10:38.261Z",
+        "gitCommitSha": "42487ee6fd791694cc9724f5d065c5872afc2a19"
+      }
+    ],
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\caveman\\caveman\\655b7d9c5431",
+        "version": "655b7d9c5431",
+        "installedAt": "2026-05-29T21:07:37.662Z",
+        "lastUpdated": "2026-06-09T18:19:59.094Z",
+        "gitCommitSha": "655b7d9c5431f822264b7732e9901c5578ac84cf"
+      }
+    ],
+    "semgrep@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-plugins-official\\semgrep\\2.0.1",
+        "version": "2.0.1",
+        "installedAt": "2026-05-30T00:32:42.275Z",
+        "lastUpdated": "2026-06-18T09:35:03.770Z",
+        "gitCommitSha": "18771d9a7f78b0cb15711ad759ab253b20aeb45d"
+      }
+    ],
+    "claude-hud@claude-hud": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\maury\\.claude\\plugins\\cache\\claude-hud\\claude-hud\\0.2.1",
+        "version": "0.2.1",
+        "installedAt": "2026-06-19T11:45:55.894Z",
+        "lastUpdated": "2026-06-19T11:45:55.894Z",
+        "gitCommitSha": "813516c32a7b950478f0f574fdd9a19725510d76"
+      }
+    ]
+  }
+}

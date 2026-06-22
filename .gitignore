@@ -1,0 +1,30 @@
+# Never commit real credentials
+.credentials.json
+*.credentials.json
+
+# Real settings (use settings.json.template instead)
+config/settings.json
+
+# Ephemeral / large binary
+memory/memory.db
+plugins-meta/cache/
+plugins-meta/marketplaces/
+
+# Logs and session state
+*.log
+*.jsonl
+cache/
+image-cache/
+paste-cache/
+shell-snapshots/
+session-env/
+sessions/
+telemetry/
+security/
+file-history/
+tasks/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
