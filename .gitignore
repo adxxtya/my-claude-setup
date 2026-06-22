@@ -24,6 +24,10 @@ security/
 file-history/
 tasks/
 
+# PII / user data backups
+skills/daxido-delete-user/backups/
+skills/**/backups/
+
 # OS
 .DS_Store
 Thumbs.db
